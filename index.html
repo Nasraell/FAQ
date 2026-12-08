@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ – Jahresabschlussveranstaltung 2027 | Sander Lebensjahr-Verwaltung</title>
+<meta name="description" content="Häufig gestellte Fragen und Antrag auf Aufenthaltsgenehmigung zur Geburtstagsfeier von Torben Sander, 15.–16.01.2027.">
+<style>
+  :root{
+    --navy:#0b2545; --blue:#13406b; --accent:#2a7de1; --line:#dde3ea;
+    --bg:#f5f7fa; --text:#1c2733; --muted:#5b6b7c; --ok:#1f8a4c; --warn:#b42318;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",Helvetica,Arial,sans-serif;color:var(--text);background:var(--bg);line-height:1.6}
+  a{color:var(--accent)}
+  .wrap{max-width:1100px;margin:0 auto}
+  .topbar{background:var(--navy);color:#cfd8e3;font-size:.8rem}
+  .topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 1.5rem;flex-wrap:wrap}
+  header{background:#fff;border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.5rem;gap:1rem;flex-wrap:wrap}
+  .logo{display:flex;align-items:center;gap:.75rem;text-decoration:none;color:var(--navy)}
+  .logo-mark{width:42px;height:42px;border-radius:8px;background:linear-gradient(135deg,var(--blue),var(--accent));color:#fff;display:grid;place-items:center;font-weight:700;font-size:1.1rem}
+  .logo-text strong{display:block;font-size:1.05rem}
+  .logo-text span{font-size:.78rem;color:var(--muted)}
+  nav a{color:var(--text);text-decoration:none;margin-left:1.25rem;font-size:.92rem}
+  nav a:hover{color:var(--accent)}
+  nav a.cta{background:var(--accent);color:#fff;padding:.45rem .9rem;border-radius:6px}
+  .hero{background:linear-gradient(120deg,var(--navy),var(--blue));color:#fff}
+  .hero .wrap{padding:3rem 1.5rem 2.5rem}
+  .crumbs{font-size:.8rem;color:#a9bbd0;margin-bottom:.75rem}
+  .hero h1{margin:0 0 .5rem;font-size:2rem;font-weight:600}
+  .hero p{margin:0;color:#d4dfeb;max-width:700px}
+  .search{margin-top:1.5rem;max-width:560px;position:relative}
+  .search input{width:100%;padding:.85rem 1rem .85rem 2.6rem;border-radius:6px;border:none;font-size:1rem}
+  .search svg{position:absolute;left:.85rem;top:50%;transform:translateY(-50%);opacity:.5}
+  main .wrap{display:grid;grid-template-columns:270px 1fr;gap:2rem;padding:2.5rem 1.5rem}
+  aside .card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:1.25rem;margin-bottom:1.25rem}
+  aside h3{margin:0 0 .75rem;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+  aside ul{list-style:none;margin:0;padding:0}
+  aside li a{display:block;padding:.35rem 0;color:var(--text);text-decoration:none;font-size:.93rem}
+  aside li a:hover{color:var(--accent)}
+  .facts dt{font-size:.75rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+  .facts dd{margin:0 0 .7rem;font-weight:600;font-size:.93rem}
+  .badge{display:inline-block;background:#fff4e0;color:#a15c00;font-size:.75rem;font-weight:600;padding:.15rem .5rem;border-radius:20px}
+  .btn{display:inline-block;text-align:center;background:var(--accent);color:#fff;text-decoration:none;padding:.65rem 1.1rem;border-radius:6px;font-weight:600;font-size:.9rem;border:none;cursor:pointer;font-family:inherit}
+  .btn:hover{background:#1f68c2}
+  .btn.block{display:block;margin-top:.5rem}
+  .btn.ghost{background:#fff;color:var(--accent);border:1px solid var(--accent)}
+  .btn:disabled{background:#9aa8b6;cursor:not-allowed}
+  section.cat{margin-bottom:2.25rem}
+  section.cat h2{font-size:1.25rem;color:var(--navy);margin:0 0 .25rem;padding-bottom:.5rem;border-bottom:2px solid var(--accent);display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
+  section.cat h2 small{font-size:.75rem;color:var(--muted);font-weight:400}
+  details{background:#fff;border:1px solid var(--line);border-radius:6px;margin-top:.6rem}
+  summary{cursor:pointer;padding:1rem 1.25rem;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:1rem}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";color:var(--accent);font-size:1.3rem;line-height:1}
+  details[open] summary::after{content:"–"}
+  details[open] summary{border-bottom:1px solid var(--line)}
+  .answer{padding:1rem 1.25rem;color:#33414f}
+  .answer p{margin:0 0 .6rem}
+  .answer p:last-child{margin:0}
+  .ref{font-size:.75rem;color:var(--muted);font-family:Consolas,monospace}
+  .notice{background:#fff8e6;border-left:4px solid #e0a100;padding:1rem 1.25rem;border-radius:4px;font-size:.92rem;margin-bottom:2rem}
+  .empty{display:none;color:var(--muted);padding:1rem 0}
+  table.agenda{width:100%;border-collapse:collapse;margin-top:.25rem}
+  table.agenda td{padding:.45rem 0;border-bottom:1px solid var(--line);vertical-align:top;font-size:.92rem}
+  table.agenda td:first-child{white-space:nowrap;font-weight:600;color:var(--navy);padding-right:1rem}
+
+  /* Antrag */
+  .panel{background:#fff;border:1px solid var(--line);border-radius:8px;padding:1.5rem;margin-top:.8rem}
+  .deadline{display:flex;gap:1rem;align-items:center;flex-wrap:wrap;background:#eef4fc;border:1px solid #cfe0f5;border-radius:6px;padding:.75rem 1rem;margin-bottom:1.25rem;font-size:.9rem}
+  .deadline strong{color:var(--navy)}
+  .deadline .count{margin-left:auto;font-family:Consolas,monospace;font-weight:700;color:var(--accent)}
+  .closed{background:#fdecea;border:1px solid #f5c2bd;color:var(--warn);border-radius:6px;padding:1rem 1.25rem;font-size:.92rem;display:none}
+  form .grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+  form label{display:block;font-size:.8rem;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:.3rem}
+  form input,form select,form textarea{width:100%;padding:.6rem .75rem;border:1px solid #c3ccd6;border-radius:5px;font-size:.95rem;font-family:inherit;background:#fff}
+  form textarea{resize:vertical;min-height:70px}
+  form .full{grid-column:1/-1}
+  form .check{display:flex;gap:.6rem;align-items:flex-start;font-size:.88rem;text-transform:none;letter-spacing:0;color:var(--text);font-weight:400}
+  form .check input{width:auto;margin-top:.3rem}
+  .hint{font-size:.78rem;color:var(--muted);margin-top:.25rem}
+  .err{color:var(--warn);font-size:.88rem;margin-top:.75rem;display:none}
+  .actions{margin-top:1.25rem;display:flex;gap:.75rem;flex-wrap:wrap}
+
+  /* Bescheid */
+  #bescheid{display:none;margin-top:1.5rem}
+  .doc{background:#fff;border:1px solid #b9c4d0;padding:2rem 2.25rem;position:relative;font-family:Georgia,"Times New Roman",serif;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+  .doc-head{display:flex;justify-content:space-between;border-bottom:2px solid var(--navy);padding-bottom:.75rem;margin-bottom:1.25rem;font-family:"Segoe UI",Arial,sans-serif;gap:1rem}
+  .doc-head .org{font-weight:700;color:var(--navy)}
+  .doc-head .org span{display:block;font-weight:400;font-size:.78rem;color:var(--muted)}
+  .doc-head .az{text-align:right;font-size:.8rem;color:var(--muted)}
+  .doc h3{text-align:center;letter-spacing:.12em;text-transform:uppercase;font-size:1.15rem;margin:.5rem 0 1.25rem;color:var(--navy)}
+  .doc table{width:100%;border-collapse:collapse;margin-bottom:1rem;font-size:.95rem}
+  .doc td{padding:.4rem .5rem;border-bottom:1px dotted #b9c4d0}
+  .doc td:first-child{width:38%;color:var(--muted)}
+  .doc ol{margin:.25rem 0 1rem 1.1rem;padding:0;font-size:.92rem}
+  .doc .small{font-size:.8rem;color:var(--muted)}
+  .sig{display:flex;justify-content:space-between;align-items:flex-end;margin-top:2rem;gap:1rem}
+  .sig .line{border-top:1px solid #333;padding-top:.25rem;font-size:.8rem;min-width:200px;text-align:center}
+  .stamp{width:130px;height:130px;border:4px double #b42318;border-radius:50%;color:#b42318;display:grid;place-items:center;text-align:center;font-family:"Segoe UI",Arial,sans-serif;font-weight:800;font-size:.72rem;line-height:1.2;transform:rotate(-14deg);opacity:.85}
+  .stamp b{font-size:.9rem;display:block;letter-spacing:.02em}
+
+  footer{background:var(--navy);color:#a9bbd0;font-size:.8rem}
+  footer .wrap{padding:1.5rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+  @media (max-width:820px){
+    main .wrap{grid-template-columns:1fr}
+    nav{display:none}
+    .hero h1{font-size:1.5rem}
+    form .grid{grid-template-columns:1fr}
+    .doc{padding:1.25rem}
+  }
+  @media print{
+    body{background:#fff}
+    body *{visibility:hidden}
+    #bescheid,#bescheid *{visibility:visible}
+    #bescheid{position:absolute;left:0;top:0;width:100%;margin:0}
+    #bescheid .actions{display:none}
+    .doc{box-shadow:none;border:none}
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <span>Dokument-Nr. FAQ-GEB-2027/01 · Version 1.2</span>
+  <span>Servicezeiten: ganzjährig, ausgenommen 16.01. ab 17:00 Uhr</span>
+</div></div>
+
+<header><div class="wrap">
+  <a class="logo" href="#">
+    <div class="logo-mark">TS</div>
+    <div class="logo-text"><strong>Sander Lebensjahr-Verwaltung</strong><span>Abteilung Jahresabschluss &amp; Festivitäten</span></div>
+  </a>
+  <nav>
+    <a href="#allgemein">Allgemeines</a>
+    <a href="#agenda">Agenda</a>
+    <a href="#ende">Abschiebung</a>
+    <a class="cta" href="#antrag">Aufenthaltsgenehmigung beantragen</a>
+  </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="crumbs">Startseite › Bürgerservice › Veranstaltungen › Jahresabschluss 2027</div>
+  <h1>Häufig gestellte Fragen (FAQ)</h1>
+  <p>Informationen zur ordnungsgemäßen Feststellung, dass der Antragsteller Torben Sander 276 aufeinanderfolgende Monate ohne Unterbrechung überlebt hat.</p>
+  <div class="search">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+    <input id="q" type="search" placeholder="Suchbegriff eingeben, z. B. „Geschenk“ oder „Abschiebung“" aria-label="FAQ durchsuchen">
+  </div>
+</div></section>
+
+<main><div class="wrap">
+
+<aside>
+  <div class="card">
+    <h3>Eckdaten des Vorgangs</h3>
+    <dl class="facts">
+      <dt>Antragsteller</dt><dd>Torben Sander</dd>
+      <dt>Termin</dt><dd>Sa, 16.01. – So, 17.01.2027</dd>
+      <dt>Beginn</dt><dd>17:00 Uhr</dd>
+      <dt>Ort</dt><dd>Beim Antragsteller zu Hause</dd>
+      <dt>Ende</dt><dd>Mit Abschiebung</dd>
+      <dt>Antragsschluss Aufenthalt</dt><dd id="deadlineSide">01.01.2027, 23:59 Uhr</dd>
+      <dt>Status</dt><dd><span class="badge">● Vorläufig genehmigt*</span></dd>
+    </dl>
+    <p class="hint">* Verschiebung bei zu vielen Absagen vorbehalten.</p>
+    <a class="btn block" href="#antrag">Aufenthaltsgenehmigung beantragen</a>
+    <a class="btn block ghost" id="ics" href="#" download="Geburtstag-Torben-Sander.ics">Termin in Kalender übernehmen</a>
+  </div>
+  <div class="card">
+    <h3>Themenbereiche</h3>
+    <ul>
+      <li><a href="#allgemein">1. Allgemeines</a></li>
+      <li><a href="#agenda">2. Agenda</a></li>
+      <li><a href="#teilnahme">3. Teilnahme &amp; Aufenthalt</a></li>
+      <li><a href="#geschenke">4. Verpflegung &amp; Geschenke</a></li>
+      <li><a href="#ende">5. Abschiebung</a></li>
+      <li><a href="#service">6. Service &amp; Beschwerden</a></li>
+      <li><a href="#antrag">7. Antrag auf Aufenthaltsgenehmigung</a></li>
+    </ul>
+  </div>
+</aside>
+
+<div>
+<div id="faq">
+
+  <div class="notice"><strong>Wichtiger Hinweis:</strong> Für die Teilnahme ist eine gültige <a href="#antrag">Aufenthaltsgenehmigung</a> erforderlich. Diese ist <strong>spätestens zwei Wochen vor dem Geburtstag</strong> zu beantragen. Danach ist das Antragsportal geschlossen.</div>
+
+  <section class="cat" id="allgemein">
+    <h2>1. Allgemeines <small>§§ 1–3 GebO</small></h2>
+    <details><summary>Was ist der Anlass der Veranstaltung?</summary><div class="answer">
+      <p>Gegenstand der Veranstaltung ist die feierliche Feststellung, dass der Antragsteller 276 aufeinanderfolgende Monate ohne Pause überlebt hat.</p>
+      <p class="ref">Rechtsgrundlage: § 1 Abs. 1 Geburtstagsordnung (GebO)</p></div></details>
+    <details><summary>Wann findet die Veranstaltung statt?</summary><div class="answer">
+      <p>Die Veranstaltung beginnt am <strong>Samstag, 16. Januar 2027, um 17:00 Uhr</strong> und erstreckt sich bis in den 17. Januar 2027.</p>
+      <p>Bei einer unverhältnismäßig hohen Zahl von Absagen behält sich der Antragsteller eine Verschiebung des Termins vor.</p>
+      <p class="ref">Rechtsgrundlage: § 2 GebO i. V. m. Anlage 1 (Terminplanung)</p></div></details>
+    <details><summary>Warum wird so früh eingeladen?</summary><div class="answer">
+      <p>Da der Antragsteller mit zunehmendem Alter langweiliger wird und einige Gäste erfahrungsgemäß Vorlauf benötigen, erfolgt die Bekanntgabe in diesem Jahr einen Monat im Voraus.</p></div></details>
+    <details><summary>Wo findet die Veranstaltung statt?</summary><div class="answer">
+      <p>Die Veranstaltung findet in der Wohnung des Antragstellers statt.</p>
+      <p>Personen, denen der Veranstaltungsort nicht bekannt ist, können die Anschrift formlos beim Antragsteller erfragen.</p></div></details>
+    <details><summary>Gibt es einen Dresscode?</summary><div class="answer">
+      <p>Ein verbindlicher Dresscode wurde nicht erlassen. Das Erscheinen in bekleidetem Zustand wird jedoch ausdrücklich empfohlen und gilt als Regelfall.</p>
+      <p class="ref">Rechtsgrundlage: § 3 GebO (Kleiderordnung, Kann-Bestimmung)</p></div></details>
+  </section>
+
+  <section class="cat" id="agenda">
+    <h2>2. Agenda <small>Anlage 2 GebO</small></h2>
+    <div class="panel">
+      <table class="agenda">
+        <tr><td>17–18 Uhr</td><td>Feststellung, wer gekommen ist und wen wir verloren haben</td></tr>
+        <tr><td>18–22 Uhr</td><td>Labern, Brettspiele und Politik?</td></tr>
+        <tr><td>22–24 Uhr</td><td>VR 3 – Schwindelgefahr</td></tr>
+        <tr><td>ab 24 Uhr</td><td>Serie (wahrscheinlich Reacher, Staffel 3) – bis zur Abschiebung ;)</td></tr>
+        <tr><td>Folgemorgen</td><td>Frühstück (geplant)</td></tr>
+      </table>
+    </div>
+    <details><summary>Ist die Teilnahme an allen Tagesordnungspunkten verpflichtend?</summary><div class="answer">
+      <p>Nein. Die Tagesordnungspunkte sind als Angebot zu verstehen. Bei TOP 3 (VR) wird auf die bestehende Schwindelgefahr hingewiesen. Die Teilnahme erfolgt auf eigenes Risiko und unter Aufsicht der Anwesenden.</p></div></details>
+    <details><summary>Wird bei TOP 2 wirklich über Politik gesprochen?</summary><div class="answer">
+      <p>Das Fragezeichen in der Agenda ist bewusst gesetzt. Eine abschließende Entscheidung trifft die Versammlung vor Ort.</p></div></details>
+    <details><summary>Was wird ab 24:00 Uhr geschaut?</summary><div class="answer">
+      <p>Ab 24:00 Uhr wird voraussichtlich die Serie „Reacher“, Staffel 3, geschaut. Die Programmplanung steht unter dem Vorbehalt kurzfristiger Änderungen. Eine Abschiebung während laufender Folgen ist zulässig.</p></div></details>
+  </section>
+
+  <section class="cat" id="teilnahme">
+    <h2>3. Teilnahme &amp; Aufenthalt <small>§§ 4–7 GebO</small></h2>
+    <details><summary>Benötige ich eine Aufenthaltsgenehmigung?</summary><div class="answer">
+      <p>Ja. Der Aufenthalt auf der Veranstaltung ist genehmigungspflichtig. Die Aufenthaltsgenehmigung ist <strong>mindestens zwei Wochen vor dem Geburtstag</strong> über das <a href="#antrag">Online-Antragsportal</a> zu beantragen.</p>
+      <p>Nach Ablauf der Antragsfrist werden keine Genehmigungen mehr erteilt. Bereits ausgestellte Bescheide behalten ihre Gültigkeit.</p>
+      <p class="ref">Rechtsgrundlage: § 4 GebO (Aufenthaltsrecht)</p></div></details>
+    <details><summary>Muss ich zusätzlich zusagen?</summary><div class="answer">
+      <p>Ja. Die Zusage erfolgt formlos per Nachricht an den Antragsteller. Der Bescheid kann der Zusage als Nachweis beigefügt werden.</p></div></details>
+    <details><summary>Darf ich eine Begleitperson mitbringen?</summary><div class="answer">
+      <p>Die Erweiterung des Teilnehmerkreises ist genehmigungspflichtig. Bitte stimmen Sie dies vorab mit dem Antragsteller ab. Jede Begleitperson benötigt einen eigenen Passierschein A38.</p></div></details>
+    <details><summary>Was benötige ich für den Einlass?</summary><div class="answer">
+      <p>Der Einlass erfolgt ausschließlich gegen Vorlage des genehmigten Passierscheins A38 (Aufenthaltsgenehmigung). Dieser wird über das <a href="#antrag">Antragsportal</a> ausgestellt.</p>
+      <p class="ref">Rechtsgrundlage: § 5 GebO (Einlasskontrolle)</p></div></details>
+    <details><summary>Ich kann erst später kommen. Ist das zulässig?</summary><div class="answer">
+      <p>Ja, sofern der beantragte Aufenthaltszeitraum dies abdeckt. Personen, die bei TOP 1 nicht anwesend sind, werden vorübergehend als verloren geführt.</p></div></details>
+    <details><summary>Ich komme nicht. Welche Konsequenzen hat das?</summary><div class="answer">
+      <p>Wer nicht kommt, hat Pech gehabt oder keine Zeit. Weitere Rechtsfolgen sind nicht vorgesehen.</p>
+      <p class="ref">Rechtsgrundlage: § 7 GebO (Säumnis)</p></div></details>
+  </section>
+
+  <section class="cat" id="geschenke">
+    <h2>4. Verpflegung &amp; Geschenke <small>§§ 8–10 GebO</small></h2>
+    <details><summary>Sind Geschenke erwünscht?</summary><div class="answer">
+      <p>Nein. Die Anwesenheit der Gäste gilt als Geschenk genug. Geschenke werden grundsätzlich abgelehnt.</p>
+      <p>Ausgenommen sind Geschenke, die nachweislich lustig sind. Über das Vorliegen einer lustigen Ausnahme entscheidet der Antragsteller nach freiem Ermessen.</p>
+      <p class="ref">Rechtsgrundlage: § 8 GebO (Geschenkverzicht mit Humorvorbehalt)</p></div></details>
+    <details><summary>Was gibt es zu essen?</summary><div class="answer">
+      <p>Als Hauptmahlzeit werden erneut Nudeln à la Ragù („Bolognese“) ausgegeben.</p>
+      <p>Für Personen, die die Nacht überstehen und nicht abgeschoben wurden, ist am Folgemorgen ein Frühstück geplant.</p>
+      <p class="ref">Rechtsgrundlage: § 9 GebO (Grundversorgung)</p></div></details>
+    <details><summary>Werden Getränke gestellt?</summary><div class="answer">
+      <p>Für nichtalkoholische Getränke wird durch den Antragsteller gesorgt.</p>
+      <p>Alkoholische Getränke sind genehmigungspflichtig und müssen <strong>rechtzeitig beantragt</strong> werden. Dies kann im Antrag auf Aufenthaltsgenehmigung erfolgen.</p>
+      <p class="ref">Rechtsgrundlage: § 10 GebO (Getränkeordnung)</p></div></details>
+    <details><summary>Darf ich Speisen oder Getränke mitbringen?</summary><div class="answer">
+      <p>Mitgebrachte Speisen und Getränke gelten als freiwillige Sachspende und gehen mit Betreten der Räumlichkeiten in das Gemeinschaftsvermögen der Veranstaltung über.</p></div></details>
+  </section>
+
+  <section class="cat" id="ende">
+    <h2>5. Abschiebung <small>§§ 11–14 GebO</small></h2>
+    <details><summary>Wann endet die Veranstaltung?</summary><div class="answer">
+      <p>Ab 24:00 Uhr wird die Veranstaltung mit einem Serienabend bis zur Abschiebung fortgesetzt. Ein festes Ende ist nicht vorgesehen. Spätestens mit Ablauf der Aufenthaltsgenehmigung entfällt das Aufenthaltsrecht.</p>
+      <p class="ref">Rechtsgrundlage: § 11 GebO (Open-End-Klausel)</p></div></details>
+    <details><summary>Wie läuft eine Abschiebung ab?</summary><div class="answer">
+      <p>Die Abschiebungsverfügung wird mündlich durch den Antragsteller bekanntgegeben. Den Betroffenen wird eine angemessene Frist zum Austrinken, Anziehen und Verabschieden eingeräumt.</p>
+      <p>Ein Widerspruch ist zulässig, hat jedoch keine aufschiebende Wirkung.</p>
+      <p class="ref">Rechtsgrundlage: § 12 GebO i. V. m. § 80 Abs. 2 „Jetzt reicht's“</p></div></details>
+    <details><summary>Was gilt, wenn meine Aufenthaltsgenehmigung abläuft?</summary><div class="answer">
+      <p>Nach Ablauf der Genehmigung halten Sie sich geduldet auf der Veranstaltung auf. Eine Duldung kann durch Mithilfe beim Aufräumen verlängert werden.</p></div></details>
+    <details><summary>Kann ich vor Ort übernachten?</summary><div class="answer">
+      <p>Übernachtungsmöglichkeiten werden nach dem Prinzip „first come, first served“ vergeben und sind nicht einklagbar. Für den Zustand am Folgemorgen wird keine Haftung übernommen.</p></div></details>
+  </section>
+
+  <section class="cat" id="service">
+    <h2>6. Service &amp; Beschwerden <small>§§ 15–17 GebO</small></h2>
+    <details><summary>Wo kann ich mich beschweren?</summary><div class="answer">
+      <p>Beschwerden sind schriftlich bei der zuständigen Beschwerdestelle einzureichen. Die reguläre Bearbeitungszeit beträgt 365 Tage.</p>
+      <p class="ref">Zuständig: Referat Z – Zurkenntnisnahme &amp; Ablage</p></div></details>
+    <details><summary>Meine Frage wurde hier nicht beantwortet.</summary><div class="answer">
+      <p>Wenden Sie sich bitte direkt an den Antragsteller. Persönliche Anfragen werden am 16.01.2027 ab 17:00 Uhr bevorzugt, aber mit nachlassender Präzision bearbeitet.</p></div></details>
+  </section>
+
+  <p class="empty" id="empty">Zu Ihrem Suchbegriff wurden keine Einträge gefunden. Bitte stellen Sie einen Antrag auf Neuformulierung Ihrer Frage.</p>
+</div>
+
+<section class="cat" id="antrag">
+  <h2>7. Antrag auf Aufenthaltsgenehmigung <small>Formular AG-1</small></h2>
+  <div class="panel">
+    <div class="deadline" id="deadlineBox">
+      <span>Antragsschluss: <strong id="deadlineText">01.01.2027, 23:59 Uhr</strong> (zwei Wochen vor dem Geburtstag)</span>
+      <span class="count" id="countdown"></span>
+    </div>
+    <div class="closed" id="closedBox">
+      <strong>Das Antragsportal ist geschlossen.</strong><br>
+      Die Frist zur Beantragung einer Aufenthaltsgenehmigung ist abgelaufen. Es werden keine weiteren Bescheide ausgestellt. Bereits erteilte Genehmigungen bleiben gültig. Für Härtefälle wenden Sie sich bitte persönlich an den Antragsteller.
+    </div>
+
+    <form id="form" novalidate>
+      <div class="grid">
+        <div><label for="vorname">Vorname</label><input id="vorname" required autocomplete="given-name"></div>
+        <div><label for="nachname">Nachname</label><input id="nachname" required autocomplete="family-name"></div>
+        <div><label for="von">Aufenthalt ab</label><input id="von" type="datetime-local" required></div>
+        <div><label for="bis">Aufenthalt bis</label><input id="bis" type="datetime-local" required></div>
+        <div class="full hint" style="margin-top:-.5rem">Zulässiger Zeitraum: 16.01.2027, 17:00 Uhr bis 17.01.2027, 12:00 Uhr.</div>
+        <div><label for="zweck">Hauptzweck des Aufenthalts</label>
+          <select id="zweck">
+            <option>Labern</option>
+            <option>Brettspiele</option>
+            <option>Politik (?)</option>
+            <option>VR 3 – trotz Schwindelgefahr</option>
+            <option>Reacher, Staffel 3</option>
+            <option>Nudeln à la Ragù</option>
+            <option>Feststellung der Anwesenheit anderer</option>
+            <option>Sonstiges / ohne erkennbaren Zweck</option>
+          </select></div>
+        <div><label for="geschenk">Angabe zu Geschenken</label>
+          <select id="geschenk">
+            <option value="0">Ich bringe kein Geschenk mit (Regelfall)</option>
+            <option value="1">Ich beantrage eine lustige Ausnahme gem. § 8 GebO</option>
+          </select></div>
+        <div class="full"><label for="alk">Antrag auf alkoholische Getränke (optional)</label><input id="alk" placeholder="Art und Menge, z. B. 2 Bier, 1 Radler – nichtalkoholische Getränke sind nicht genehmigungspflichtig"></div>
+        <div class="full"><label for="bem">Bemerkungen (optional)</label><textarea id="bem" placeholder="z. B. Unverträglichkeiten, Wunsch-Brettspiel, Begründung der lustigen Ausnahme"></textarea></div>
+        <div class="full"><label class="check"><input type="checkbox" id="ok" required> Ich habe die FAQ zur Kenntnis genommen und erkenne an, dass ab 24:00 Uhr jederzeit eine Abschiebung erfolgen kann.</label>
+          <p class="hint" style="margin:.4rem 0 0 1.6rem">Hinweis: Der Einlass erfolgt ausschließlich gegen Vorlage des genehmigten Passierscheins A38.</p></div>
+      </div>
+      <p class="err" id="err"></p>
+      <div class="actions"><button class="btn" type="submit" id="submit">Antrag einreichen</button></div>
+    </form>
+  </div>
+
+  <div id="bescheid">
+    <div class="doc">
+      <div class="doc-head">
+        <div class="org">Sander Lebensjahr-Verwaltung<span>Abteilung Jahresabschluss &amp; Festivitäten · Referat Aufenthalt</span></div>
+        <div class="az">Aktenzeichen: <strong id="b-az"></strong><br>Ausgestellt am: <span id="b-datum"></span></div>
+      </div>
+      <h3>Aufenthaltsgenehmigung</h3>
+      <p style="text-align:center;margin:-1rem 0 1.25rem;font-size:.85rem;color:#5b6b7c">zugleich Passierschein A38</p>
+      <p>Auf Ihren Antrag vom <span id="b-datum2"></span> ergeht folgender Bescheid:</p>
+      <table>
+        <tr><td>Name, Vorname</td><td id="b-name"></td></tr>
+        <tr><td>Gültig ab</td><td id="b-von"></td></tr>
+        <tr><td>Gültig bis</td><td id="b-bis"></td></tr>
+        <tr><td>Genehmigte Aufenthaltsdauer</td><td id="b-dauer"></td></tr>
+        <tr><td>Aufenthaltszweck</td><td id="b-zweck"></td></tr>
+        <tr><td>Alkoholische Getränke</td><td id="b-alk"></td></tr>
+        <tr><td>Geschenkstatus</td><td id="b-geschenk"></td></tr>
+      </table>
+      <p><strong>Nebenbestimmungen:</strong></p>
+      <ol id="b-auflagen"></ol>
+      <p class="small"><strong>Rechtsbehelfsbelehrung:</strong> Gegen diesen Bescheid kann innerhalb von 365 Tagen Beschwerde bei Referat Z eingelegt werden. Die Beschwerde hat keine aufschiebende Wirkung, insbesondere nicht gegenüber einer Abschiebung.</p>
+      <div class="sig">
+        <div class="line">Im Auftrag<br>T. Sander, Antragsteller &amp; Behördenleitung</div>
+        <div class="stamp"><div><b>GENEHMIGT</b>Lebensjahr-<br>Verwaltung<br>2027</div></div>
+      </div>
+      <p class="small" style="margin-top:1.5rem">Dieser Bescheid wurde maschinell erstellt und ist ohne Unterschrift gültig. Er ist eine scherzhafte Einladung, kein amtliches Dokument.</p>
+    </div>
+    <div class="actions">
+      <button class="btn" type="button" onclick="window.print()">Bescheid drucken / als PDF speichern</button>
+      <button class="btn ghost" type="button" id="copy">Text für Zusage kopieren</button>
+      <button class="btn ghost" type="button" id="neu">Neuen Antrag stellen</button>
+    </div>
+  </div>
+</section>
+</div>
+
+</div></main>
+
+<footer><div class="wrap">
+  <span>© 2027 Sander Lebensjahr-Verwaltung · Abteilung Jahresabschluss &amp; Festivitäten</span>
+  <span>Private Einladung zu einer Geburtstagsfeier – keine echte Behörde oder Firma.</span>
+</div></footer>
+
+<script>
+  // ===== Einstellungen =====
+  // Antragsschluss: zwei Wochen vor dem Geburtstag (16.01.2027) -> Ende 01.01.2027
+  const DEADLINE   = new Date('2027-01-02T00:00:00+01:00');
+  const EVENT_FROM = '2027-01-16T17:00';
+  const EVENT_TO   = '2027-01-17T12:00';
+
+  // ===== FAQ-Suche =====
+  const q = document.getElementById('q');
+  const items = [...document.querySelectorAll('#faq details')];
+  const cats = [...document.querySelectorAll('#faq section.cat')];
+  q.addEventListener('input', () => {
+    const t = q.value.trim().toLowerCase();
+    let hits = 0;
+    items.forEach(d => {
+      const match = !t || d.textContent.toLowerCase().includes(t);
+      d.style.display = match ? '' : 'none';
+      d.open = !!t && match;
+      if (match) hits++;
+    });
+    cats.forEach(c => {
+      const any = [...c.querySelectorAll('details')].some(d => d.style.display !== 'none');
+      c.style.display = (any || (!t)) ? '' : 'none';
+    });
+    document.getElementById('empty').style.display = hits ? 'none' : 'block';
+  });
+
+  // ===== Kalender =====
+  const ics = [
+    'BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Sander Lebensjahr-Verwaltung//FAQ//DE',
+    'BEGIN:VEVENT','UID:geb-torben-2027@faq','DTSTAMP:20261208T120000Z',
+    'DTSTART;TZID=Europe/Berlin:20270116T170000','DTEND;TZID=Europe/Berlin:20270117T100000',
+    'SUMMARY:Geburtstag Torben Sander (Jahresabschlussveranstaltung)',
+    'DESCRIPTION:17-18 Anwesenheitsfeststellung\\n18-22 Labern\\, Brettspiele und Politik?\\n22-24 VR 3 - Schwindelgefahr\\nab 24 Reacher Staffel 3 bis zur Abschiebung\\nFolgemorgen Frühstück',
+    'END:VEVENT','END:VCALENDAR'
+  ].join('\r\n');
+  document.getElementById('ics').href = 'data:text/calendar;charset=utf-8,' + encodeURIComponent(ics);
+
+  // ===== Antragsportal =====
+  const form = document.getElementById('form');
+  const von = document.getElementById('von');
+  const bis = document.getElementById('bis');
+  [von, bis].forEach(i => { i.min = EVENT_FROM; i.max = EVENT_TO; });
+  von.value = EVENT_FROM; bis.value = '2027-01-17T02:00';
+
+  const fmt = d => d.toLocaleString('de-DE', {weekday:'short', day:'2-digit', month:'2-digit', year:'numeric', hour:'2-digit', minute:'2-digit'}) + ' Uhr';
+  const pad = n => String(n).padStart(2,'0');
+
+  function portalOffen(){ return new Date() < DEADLINE; }
+
+  function updateCountdown(){
+    const ms = DEADLINE - new Date();
+    if (ms <= 0){
+      form.style.display = 'none';
+      document.getElementById('deadlineBox').style.display = 'none';
+      document.getElementById('closedBox').style.display = 'block';
+      return;
+    }
+    const d = Math.floor(ms/864e5), h = Math.floor(ms/36e5)%24, m = Math.floor(ms/6e4)%60, s = Math.floor(ms/1e3)%60;
+    document.getElementById('countdown').textContent = `Restlaufzeit: ${d} T ${pad(h)}:${pad(m)}:${pad(s)}`;
+  }
+  updateCountdown();
+  setInterval(updateCountdown, 1000);
+
+  function aktenzeichen(name){
+    let h = 0; for (const c of name + Date.now()) h = (h*31 + c.charCodeAt(0)) >>> 0;
+    return 'AG-2027/' + String(h % 100000).padStart(5,'0');
+  }
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    const err = document.getElementById('err');
+    err.style.display = 'none';
+    if (!portalOffen()){ updateCountdown(); return; }
+
+    const vn = document.getElementById('vorname').value.trim();
+    const nn = document.getElementById('nachname').value.trim();
+    const a = new Date(von.value), b = new Date(bis.value);
+    const min = new Date(EVENT_FROM), max = new Date(EVENT_TO);
+    let msg = '';
+    if (!vn || !nn) msg = 'Bitte füllen Sie Vor- und Nachname vollständig aus. Anonyme Anträge werden nicht bearbeitet.';
+    else if (!von.value || !bis.value) msg = 'Bitte geben Sie den beantragten Aufenthaltszeitraum an.';
+    else if (a < min || b > max) msg = 'Der beantragte Zeitraum liegt außerhalb des zulässigen Rahmens (16.01.2027, 17:00 Uhr bis 17.01.2027, 12:00 Uhr).';
+    else if (b <= a) msg = 'Das Ende des Aufenthalts muss nach dessen Beginn liegen. Zeitreisen sind nicht genehmigungsfähig.';
+    else if (!document.getElementById('ok').checked) msg = 'Bitte bestätigen Sie die Kenntnisnahme der FAQ.';
+    if (msg){ err.textContent = msg; err.style.display = 'block'; return; }
+
+    const now = new Date();
+    const dauerMin = Math.round((b - a)/6e4);
+    const alk = document.getElementById('alk').value.trim();
+    const geschenk = document.getElementById('geschenk').value === '1';
+    const zweck = document.getElementById('zweck').value;
+
+    const auflagen = [];
+    if (a > new Date('2027-01-16T18:00')) auflagen.push('Da der Aufenthalt erst nach TOP 1 beginnt, wird die Person bis zum Eintreffen als verloren geführt.');
+    else auflagen.push('Die Person hat sich zu TOP 1 (17–18 Uhr) zur Feststellung der Anwesenheit einzufinden.');
+    if (b > new Date('2027-01-16T22:00') && a < new Date('2027-01-17T00:00')) auflagen.push('Die Teilnahme an TOP 3 (VR) ist gestattet. Auf die Schwindelgefahr wurde hingewiesen.');
+    if (b > new Date('2027-01-17T00:00')) auflagen.push('Ab 24:00 Uhr wird eine Serie gesichtet (voraussichtlich Reacher, Staffel 3). Es kann jederzeit eine Abschiebung angeordnet werden. Die Genehmigung schützt hiervor nicht.');
+    if (b >= new Date('2027-01-17T08:00')) auflagen.push('Die Genehmigung umfasst die Teilnahme am Frühstück.');
+    auflagen.push(alk
+      ? 'Der Antrag auf alkoholische Getränke wird vorbehaltlich der Verfügbarkeit bewilligt. Nichtalkoholische Getränke sowie Nudeln à la Ragù „Bolognese“ werden gestellt.'
+      : 'Die Versorgung erfolgt mit alkoholfreien Getränken sowie Nudeln à la Ragù „Bolognese“.');
+    if (zweck.startsWith('Politik')) auflagen.push('Politische Diskussionen sind nur mit Fragezeichen zulässig.');
+    auflagen.push(geschenk
+      ? 'Das angekündigte Geschenk wird vor Ort auf Lustigkeit geprüft. Bei Nichtbestehen erfolgt Rückgabe.'
+      : 'Die Anwesenheit der Person wird als Geschenk anerkannt.');
+    auflagen.push('Der Einlass erfolgt ausschließlich gegen Vorlage dieses Bescheids als Passierschein A38.');
+
+    const set = (id, v) => document.getElementById(id).textContent = v;
+    set('b-az', aktenzeichen(vn+nn));
+    set('b-datum', now.toLocaleDateString('de-DE'));
+    set('b-datum2', now.toLocaleDateString('de-DE'));
+    set('b-name', `${nn}, ${vn}`);
+    set('b-von', fmt(a));
+    set('b-bis', fmt(b));
+    set('b-dauer', `${Math.floor(dauerMin/60)} Std. ${dauerMin%60} Min.`);
+    set('b-zweck', zweck);
+    set('b-alk', alk || 'Nicht beantragt');
+    set('b-geschenk', geschenk ? 'Lustige Ausnahme beantragt (§ 8 GebO)' : 'Kein Geschenk (Regelfall)');
+    document.getElementById('b-auflagen').innerHTML = auflagen.map(t => `<li>${t.replace(/</g,'&lt;')}</li>`).join('');
+
+    form.style.display = 'none';
+    document.getElementById('bescheid').style.display = 'block';
+    document.getElementById('bescheid').scrollIntoView({behavior:'smooth'});
+  });
+
+  document.getElementById('neu').addEventListener('click', () => {
+    document.getElementById('bescheid').style.display = 'none';
+    if (portalOffen()) form.style.display = '';
+    document.getElementById('antrag').scrollIntoView({behavior:'smooth'});
+  });
+
+  document.getElementById('copy').addEventListener('click', async () => {
+    const t = `Hiermit sage ich zu. Aufenthaltsgenehmigung ${document.getElementById('b-az').textContent} liegt vor: ${document.getElementById('b-von').textContent} bis ${document.getElementById('b-bis').textContent}.`;
+    try { await navigator.clipboard.writeText(t); document.getElementById('copy').textContent = 'Kopiert ✓'; }
+    catch(e){ prompt('Text kopieren:', t); }
+  });
+</script>
+</body>
+</html>
